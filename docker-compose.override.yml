@@ -18,3 +18,4 @@ services:
       - ./services/caddy/Caddyfile:/etc/caddy/Caddyfile:ro
     depends_on:
       - app
+      
