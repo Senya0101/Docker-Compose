@@ -2,7 +2,6 @@ services:
   app:
     build:
       context: .
-      dockerfile: Dockerfile
+      dockerfile: Dockerfile.production
+    image: senya0101/docker-compose:latest
     command: make test
-    volumes:
-      - ./app:/app
